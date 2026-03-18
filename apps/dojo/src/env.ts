@@ -2,6 +2,7 @@ type envVars = {
   ag2Url: string;
   serverStarterUrl: string;
   serverStarterAllFeaturesUrl: string;
+  cheshireCatAiUrl: string;
   mastraUrl: string;
   langgraphPythonUrl: string;
   langgraphFastApiUrl: string;
@@ -40,6 +41,7 @@ export default function getEnvVars(): envVars {
     ag2Url: process.env.AG2_URL || 'http://localhost:8018',
     serverStarterUrl: process.env.SERVER_STARTER_URL || 'http://localhost:8000',
     serverStarterAllFeaturesUrl: process.env.SERVER_STARTER_ALL_FEATURES_URL || 'http://localhost:8000',
+    cheshireCatAiUrl: process.env.CHESHIRE_CAT_AI_URL || 'http://localhost:1865',
     mastraUrl: process.env.MASTRA_URL || 'http://localhost:4111',
     langgraphPythonUrl: process.env.LANGGRAPH_PYTHON_URL || 'http://localhost:2024',
     langgraphFastApiUrl: process.env.LANGGRAPH_FAST_API_URL || 'http://localhost:8000',

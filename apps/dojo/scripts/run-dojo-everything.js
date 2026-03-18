@@ -60,6 +60,12 @@ const ALL_SERVICES = {
     cwd: path.join(integrationsRoot, 'server-starter/python/examples'),
     env: { PORT: 8000 },
   }],
+  'cheshire-cat-ai': [{
+    command: 'uv run dev',
+    name: 'Cheshire Cat AI',
+    cwd: path.join(integrationsRoot, 'cheshire-cat-ai/python/examples'),
+    env: { PORT: 8000 },
+  }],
   'server-starter-all': [{
     command: 'uv run dev',
     name: 'Server AF',

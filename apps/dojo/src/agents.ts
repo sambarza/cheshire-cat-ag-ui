@@ -6,6 +6,7 @@ import { mapAgents } from "./utils/agents";
 import { MiddlewareStarterAgent } from "@ag-ui/middleware-starter";
 import { ServerStarterAgent } from "@ag-ui/server-starter";
 import { ServerStarterAllFeaturesAgent } from "@ag-ui/server-starter-all-features";
+import { CheshireCatAi } from "@ag-ui/cheshire-cat-ai";
 import { MastraClient } from "@mastra/client-js";
 import { MastraAgent } from "@ag-ui/mastra";
 // import { VercelAISDKAgent } from "@ag-ui/vercel-ai-sdk";
@@ -54,6 +55,10 @@ export const agentsIntegrations = {
 
   "server-starter": async () => ({
     agentic_chat: new ServerStarterAgent({ url: envVars.serverStarterUrl }),
+  }),
+
+  "cheshire-cat-ai": async () => ({
+    agentic_chat: new CheshireCatAi({ url: `${envVars.cheshireCatAiUrl}/api/v2/agents/default/message_asgi` }),
   }),
 
   "adk-middleware": async () =>

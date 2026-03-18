@@ -127,6 +127,15 @@ const agentFilesMapper: Record<
       {},
     );
   },
+  "cheshire-cat-ai": () => ({
+    agentic_chat: [
+      path.join(
+        __dirname,
+        integrationsFolderPath,
+        `/cheshire-cat-ai/python/examples/example_server/__init__.py`,
+      ),
+    ],
+  }),
   "server-starter": () => ({
     agentic_chat: [
       path.join(

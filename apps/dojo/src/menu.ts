@@ -260,6 +260,11 @@ export const menuIntegrations = [
     features: ["agentic_chat", "v1_agentic_chat"],
   },
   {
+    id: "cheshire-cat-ai",
+    name: "Cheshire Cat AI",
+    features: ["agentic_chat", "v1_agentic_chat"],
+  },
+  {
     id: "server-starter-all-features",
     name: "Server Starter (All Features)",
     features: [

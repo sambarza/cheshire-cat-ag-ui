@@ -54,6 +54,11 @@ const ALL_TARGETS = {
     name: "Server Starter",
     cwd: path.join(integrationsRoot, "server-starter/python/examples"),
   },
+  "cheshire-cat-ai": {
+    command: "uv sync",
+    name: "Cheshire Cat AI",
+    cwd: path.join(integrationsRoot, "cheshire-cat-ai/python/examples"),
+  },
   "server-starter-all": {
     command: "uv sync",
     name: "Server AF",
